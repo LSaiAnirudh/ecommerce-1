@@ -1,0 +1,68 @@
+<!-- File: admin/admin.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard - Ryujin Admin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="admin-style.css" />
+  <script type="module" src="js/firebase.js"></script>
+  <script type="module" src="js/admin-dashboard.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="sidebar-logo">🛠️ Ryujin Admin</div>
+    <nav>
+      <a href="admin.html" class="active">Dashboard</a>
+      <a href="admin-products.html">Products</a>
+      <a href="admin-orders.html">Orders</a>
+      <a href="admin-customers.html">Customers</a>
+      <a href="admin-reviews.html">Reviews</a>
+      <a href="admin-login.html">Logout</a>
+    </nav>
+  </aside>
+
+  <main class="admin-dashboard">
+    <div class="admin-header">
+      <h1>Welcome, Admin</h1>
+    </div>
+
+    <!-- Dashboard Cards -->
+    <div class="dashboard-cards">
+      <div class="card" id="total-products">
+        <h2>🛍️ Products</h2>
+        <p class="count">--</p>
+      </div>
+      <div class="card" id="total-orders">
+        <h2>📦 Orders</h2>
+        <p class="count">--</p>
+      </div>
+      <div class="card" id="total-customers">
+        <h2>👥 Customers</h2>
+        <p class="count">--</p>
+      </div>
+      <div class="card" id="total-reviews">
+        <h2>⭐ Reviews</h2>
+        <p class="count">--</p>
+      </div>
+    </div><br><br>
+
+    <!-- Chart Area -->
+    <div class="dashboard-grid">
+      <div class="chart-card">
+        <h3>📈 Orders Per Day</h3>
+        <canvas id="ordersChart"></canvas>
+      </div>
+      <div class="chart-card">
+        <h3>📊 Stock Levels</h3>
+        <canvas id="stockChart"></canvas>
+      </div>
+      <div class="chart-card">
+        <h3>🎯 Sales by Category</h3>
+        <canvas id="categoryChart"></canvas>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,20 @@
+digraph RyujinStoreUML {
+	rankdir=TB size=10
+	UML [label="UML Diagram Type" color=blue fontcolor=white shape=box style=filled]
+	Structural [label="Structural Diagrams" color=pink shape=box style=filled]
+	Behavioral [label="Behavioral Diagrams" color=gold shape=box style=filled]
+	UML -> Structural
+	UML -> Behavioral
+	"Class Diagram" [label="Class Diagram" color=mistyrose shape=box style="rounded,filled"]
+	Structural -> "Class Diagram"
+	"Component Diagram" [label="Component Diagram" color=mistyrose shape=box style="rounded,filled"]
+	Structural -> "Component Diagram"
+	"Deployment Diagram" [label="Deployment Diagram" color=mistyrose shape=box style="rounded,filled"]
+	Structural -> "Deployment Diagram"
+	"Use Case Diagram" [label="Use Case Diagram" color=lightgoldenrod1 shape=box style="rounded,filled"]
+	Behavioral -> "Use Case Diagram"
+	"Sequence Diagram" [label="Sequence Diagram" color=lightgoldenrod1 shape=box style="rounded,filled"]
+	Behavioral -> "Sequence Diagram"
+	"Activity Diagram" [label="Activity Diagram" color=lightgoldenrod1 shape=box style="rounded,filled"]
+	Behavioral -> "Activity Diagram"
+}

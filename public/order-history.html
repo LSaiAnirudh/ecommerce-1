@@ -1,0 +1,84 @@
+<!-- File: order-history.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Order History - Ryujin</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">
+  <a href="index.html">
+    <img src="assets/logo/logo-ryujin.png" alt="Ryujin Logo" class="logo-img" />
+  </a>
+</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="contact.html">Contact</a>
+      <a href="feedback.html">Feedback</a>
+    </nav>
+    <div class="nav-icons">
+      <a href="wishlist.html">❤️</a>
+      <a href="cart.html">🛒</a>
+      <button id="account-btn" class="btn-outline">👤</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Your Orders</h2>
+    <div id="order-history-list"></div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+  <div class="footer-top">
+    <div class="footer-column">
+      <h4>NEED HELP</h4>
+      <ul>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="orders.html">Track Order</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+        <li><a href="account.html">My Account</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>COMPANY</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Gift Cards</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>MORE INFO</h4>
+      <ul>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>CONNECT WITH US</h4>
+      <div class="social-icons">
+        <a href="#"><img src="assets/icons/instagram_icon.svg" alt="Instagram" /></a>
+        <a href="#"><img src="assets/icons/github_icon.svg" alt="GitHub" /></a>
+        <a href="#"><img src="assets/icons/email_icon.svg" alt="Email" /></a>
+      </div>
+      <p>Email: lsaianirudh@gmail.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© Ryujin Store 2025-26. All rights reserved.</p>
+    <p>Made with ❤️ using Firebase, Cloudinary & UPI integration.</p>
+  </div>
+</footer>
+
+  <script type="module" src="js/firebase.js"></script>
+  <script type="module" src="js/order-history.js"></script>
+</body>
+</html>

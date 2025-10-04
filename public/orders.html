@@ -1,0 +1,97 @@
+<!-- File: orders.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Orders - Ryujin</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/account.js"></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">
+  <a href="index.html">
+    <img src="assets/logo/logo-ryujin.png" alt="Ryujin Logo" class="logo-img" />
+  </a>
+</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="contact.html">Contact</a>
+      <a href="feedback.html">Feedback</a>
+    </nav>
+    <div class="nav-icons">
+      <a href="wishlist.html">❤️</a>
+      <a href="cart.html">🛒</a>
+      <a href="account.html">👤</a>
+    </div>
+  </header>
+
+  <!-- Orders Section -->
+  <main class="orders-container">
+    <h1>My Orders</h1>
+
+    <section id="order-history">
+      <!-- Sample Order -->
+      <div class="order-card">
+        <p><strong>Order ID:</strong> RYJ123456</p>
+        <p><strong>Date:</strong> July 10, 2025</p>
+        <p><strong>Total:</strong> ₹1,799</p>
+        <p><strong>Status:</strong> <span class="status success">Delivered</span></p>
+        <button class="btn-outline">View Items</button>
+      </div>
+
+      <!-- More orders injected via JS -->
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+  <div class="footer-top">
+    <div class="footer-column">
+      <h4>NEED HELP</h4>
+      <ul>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="orders.html">Track Order</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+        <li><a href="account.html">My Account</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>COMPANY</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Gift Cards</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>MORE INFO</h4>
+      <ul>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>CONNECT WITH US</h4>
+      <div class="social-icons">
+        <a href="#"><img src="assets/icons/instagram_icon.svg" alt="Instagram" /></a>
+        <a href="#"><img src="assets/icons/github_icon.svg" alt="GitHub" /></a>
+        <a href="#"><img src="assets/icons/email_icon.svg" alt="Email" /></a>
+      </div>
+      <p>Email: lsaianirudh@gmail.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© Ryujin Store 2025-26. All rights reserved.</p>
+    <p>Made with ❤️ using Firebase, Cloudinary & UPI integration.</p>
+  </div>
+</footer>
+</body>
+</html>

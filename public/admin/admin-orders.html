@@ -1,0 +1,47 @@
+<!-- File: admin/admin-orders.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Manage Orders - Ryujin Admin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="admin-style.css" />
+  <script type="module" src="js/firebase.js"></script>
+  <script type="module" src="js/admin-orders.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="sidebar-logo">🛠️ Ryujin Admin</div>
+    <nav>
+      <a href="admin.html">Dashboard</a>
+      <a href="admin-products.html">Products</a>
+      <a href="admin-orders.html" class="active">Orders</a>
+      <a href="admin-customers.html">Customers</a>
+      <a href="admin-reviews.html">Reviews</a>
+      <a href="admin-login.html">Logout</a>
+    </nav>
+  </aside>
+
+  <main class="admin-dashboard">
+    <div class="admin-header">
+      <h1>All Orders</h1>
+    </div>
+
+    <table class="admin-table">
+      <thead>
+        <tr>
+          <th>User</th>
+          <th>Date</th>
+          <th>Total</th>
+          <th>Status</th>
+          <th>Items</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="order-list">
+        <!-- Filled by JS -->
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>

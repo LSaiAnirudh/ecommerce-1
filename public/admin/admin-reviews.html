@@ -1,0 +1,46 @@
+<!-- File: admin/admin-reviews.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Reviews - Ryujin Admin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="admin-style.css" />
+  <script type="module" src="js/firebase.js"></script>
+  <script type="module" src="js/admin-reviews.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="sidebar-logo">🛠️ Ryujin Admin</div>
+    <nav>
+      <a href="admin.html">Dashboard</a>
+      <a href="admin-products.html">Products</a>
+      <a href="admin-orders.html">Orders</a>
+      <a href="admin-customers.html">Customers</a>
+      <a href="admin-reviews.html" class="active">Reviews</a>
+      <a href="admin-login.html">Logout</a>
+    </nav>
+  </aside>
+
+  <main class="admin-dashboard">
+    <div class="admin-header">
+      <h1>Customer Reviews</h1>
+    </div>
+
+    <table class="admin-table">
+      <thead>
+        <tr>
+          <th>User</th>
+          <th>Product</th>
+          <th>Rating</th>
+          <th>Comment</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="review-list">
+        <!-- JS Populated -->
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>

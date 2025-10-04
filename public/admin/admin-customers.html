@@ -1,0 +1,44 @@
+<!-- File: admin/admin-customers.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Customers - Ryujin Admin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="admin-style.css" />
+  <script type="module" src="js/firebase.js"></script>
+  <script type="module" src="js/admin-customers.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="sidebar-logo">🛠️ Ryujin Admin</div>
+    <nav>
+      <a href="admin.html">Dashboard</a>
+      <a href="admin-products.html">Products</a>
+      <a href="admin-orders.html">Orders</a>
+      <a href="admin-customers.html" class="active">Customers</a>
+      <a href="admin-reviews.html">Reviews</a>
+      <a href="admin-login.html">Logout</a>
+    </nav>
+  </aside>
+
+  <main class="admin-dashboard">
+    <div class="admin-header">
+      <h1>All Customers</h1>
+    </div>
+
+    <table class="admin-table">
+      <thead>
+        <tr>
+          <th>Email</th>
+          <th>User ID</th>
+          <th>Registered</th>
+        </tr>
+      </thead>
+      <tbody id="customer-list">
+        <!-- Filled via JS -->
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>

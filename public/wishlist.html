@@ -1,0 +1,32 @@
+<!-- File: wishlist.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Wishlist - Ryujin</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div href="index.html" class="logo">🌀 Ryujin</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="contact.html">Contact</a>
+      <a href="feedback.html">Feedback</a>
+    </nav>
+    <div class="nav-icons">
+      <a href="wishlist.html">❤️</a>
+      <a href="cart.html">🛒</a>
+      <button id="account-btn" class="btn-outline">👤</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Your Wishlist</h2>
+    <div id="wishlist-list" class="product-grid"></div>
+  </main>
+
+  <script type="module" src="js/firebase.js"></script>
+  <script type="module" src="js/wishlist.js"></script>
+</body>
+</html>
